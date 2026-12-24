@@ -4,6 +4,5 @@ categorie: compte
 ordre: 1
 mots: ignorer, rouvrir, carte, premiers pas, démarrer, étapes
 ---
-Ouvrez **Réglages**, puis touchez **Revoir les étapes de démarrage**. La carte **Pour démarrer** revient en haut de l’**Accueil**, avec les étapes qu’il vous reste à faire.
-
-Un geste sur **Ignorer** suffit pour la refermer à nouveau.
+La carte ne revient pas sur l’**Accueil**, mais vos étapes restent dans **Réglages**. Tout en haut, **Pour démarrer** dit combien sont faites, et son bouton vous mène à la suivante.
+Elle disparaît quand tout est fait.

@@ -8,6 +8,6 @@ Dans l’**Agenda**, appuyez sur **Nouveau RDV**, ou directement sur un créneau
 
 ![Le bouton Nouveau RDV et le lien Bloquer un créneau, en bas de l’Agenda](images/agenda-nouveau-rdv.png)
 
-Le client doit déjà avoir sa fiche : s’il est nouveau, créez-la d’abord dans l’onglet **Clients**.
+S’il est nouveau, tapez son nom dans la recherche, puis appuyez sur **Créer le client**.
 
 Pour une absence ou une pause, utilisez **Bloquer un créneau**.
